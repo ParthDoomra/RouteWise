@@ -9,44 +9,37 @@ Enter delivery orders and RouteWise plans a short route for every vehicle. It tr
 ### 1. Landing page
 An interactive 3D globe and a clear pitch: deterministic 2-opt routing plus AI delay messages. Managers and drivers sign in from here. Customers never sign in.
 
-![Landing page](<img width="1920" height="1080" alt="Screenshot (503)" src="https://github.com/user-attachments/assets/a0fbe08f-7cbe-4757-be5e-22889b36dcf7" />
-)
+![Landing page](https://github.com/user-attachments/assets/a0fbe08f-7cbe-4757-be5e-22889b36dcf7)
 
 ### 2. Operations dashboard
 Live fleet radar and active deliveries and a feed of recent customer notifications. Each notification is tagged as a template message or an AI-generated one, and sending is marked as simulated.
 
-![Dashboard](<img width="1920" height="1080" alt="Screenshot (504)" src="https://github.com/user-attachments/assets/602a59f9-ec9e-4a00-b290-b6db1e4de0c6" />
-)
+![Dashboard](https://github.com/user-attachments/assets/602a59f9-ec9e-4a00-b290-b6db1e4de0c6)
 
 ### 3. Live dispatch map
 Every vehicle on a map with status filters and search. The demo control starts the GPS simulator and the inspector shows the selected vehicle with its driver and capacity and position.
 
-![Live map](<img width="1920" height="1080" alt="Screenshot (505)" src="https://github.com/user-attachments/assets/f8b7b5a4-b895-4e5b-8606-4721f29e4aa4" />
-)
+![Live map](https://github.com/user-attachments/assets/f8b7b5a4-b895-4e5b-8606-4721f29e4aa4)
 
 ### 4. Orders and delivery manifest
 Each order has a readable order code and a private tracking link. Pending orders are the input to the route planner.
 
-![Orders](<img width="1920" height="1080" alt="Screenshot (506)" src="https://github.com/user-attachments/assets/ec8c52da-1cf4-4a8d-948f-b6cfbff50cb9" />
-)
+![Orders](https://github.com/user-attachments/assets/ec8c52da-1cf4-4a8d-948f-b6cfbff50cb9)
 
 ### 5. Fleet and vehicles
 The vehicle roster with driver and payload capacity and live position and odometer. A second tab shows the maintenance and service bay.
 
-![Vehicles](<img width="1920" height="1080" alt="Screenshot (507)" src="https://github.com/user-attachments/assets/7afbe9b6-0c8e-4e6a-9343-3635f54584c2" />
-)
+![Vehicles](https://github.com/user-attachments/assets/7afbe9b6-0c8e-4e6a-9343-3635f54584c2)
 
 ### 6. Analytics
 On-time rate and cost per delivery and load utilization and the split between template and AI messages. A daily trend and the average turnaround per vehicle sit below. The badge shows that demo history is included.
 
-![Analytics](<img width="1920" height="1080" alt="Screenshot (508)" src="https://github.com/user-attachments/assets/b61f2ebb-0b9e-40a3-8a60-c201f5f04036" />
-)
+![Analytics](https://github.com/user-attachments/assets/b61f2ebb-0b9e-40a3-8a60-c201f5f04036)
 
 ### 7. Routing demo on real orders
 `demo_db_routing.py` takes the pending orders from the database and runs Nearest Neighbor and then 2-opt. It does this in both straight-line and road mode and prints the stops leg by leg.
 
-![Routing demo](<img width="1920" height="1080" alt="Screenshot (502)" src="https://github.com/user-attachments/assets/dc0fc2ee-d611-41da-9a65-d10e8bb18aa6" />
-)
+![Routing demo](https://github.com/user-attachments/assets/dc0fc2ee-d611-41da-9a65-d10e8bb18aa6)
 
 > **Note on the numbers:** The on-time rate in the analytics screenshot includes labelled demo history (added by `seed_history.py`) because a new system has no delivery history yet. Demo rows are flagged in the database and a switch removes them. Cost per delivery is an estimate from distance only at a configured rate per km. GPS and SMS are simulated. Road distances come from the public OSRM service. If it is unreachable the system falls back to straight-line distance and says so.
 
@@ -238,12 +231,10 @@ RouteWise/
 │   ├── requirements.txt
 │   └── .env.example
 ├── frontend/                 # React + TypeScript + Vite
-├── docs/
-│   └── screenshots/          # README screenshots
 ├── 01-Product-Requirements-Document.md
 ├── 02-Technical-Architecture-Document.md
 ├── 03-Security-and-Access-Document.md
 ├── 04-Frontend-Specification.md
 ├── 05-Feature-Ticket-List.md
 └── README.md
-```<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/269a8eb1-c300-4378-a0e9-0a052266eb79" />
+```
